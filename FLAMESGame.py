@@ -10,17 +10,11 @@ for letter in list1 [:] :
      removed_letter = list2.remove (letter)
 compteur = len(list1) + len(list2)
 FLAMES = ["F","L","A","M","E","S"]
+i= int (0)
 while len(FLAMES) >1 :
-    tour = 0
-    position = 0
-    while tour < compteur :
-       position : int= position + 1
-       if position >= len(FLAMES) :
-            position= 0
-       tour = tour + 1
-    FLAMES.remove(FLAMES[position])
-    if position >= len(FLAMES):
-       position = 0  
+    i = (i + compteur -1) % len (FLAMES)
+    FLAMES.pop(i)
+    print(FLAMES) 
 if FLAMES [0] == "F" :
    print ("you are friends")
 elif FLAMES [0] == "L" :
