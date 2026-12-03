@@ -1,20 +1,19 @@
-prenom1 = str(input("Entrez le premier prénom : "))
-prenom2 = str(input("Entrez le deuxieme prénom :"))
-upper_prenom1 = prenom1.upper()   
-upper_prenom2 = prenom2.upper()
-list1 = list(upper_prenom1)
-list2 = list(upper_prenom2)
+prenom1 = str(input("Entrez le premier prénom : ")).lower().replace(" ", "")
+prenom2 = str(input("Entrez le deuxieme prénom : ")).lower().replace(" ", "")
+list1 = list(prenom1)
+list2 = list(prenom2)
 for letter in list1 [:] :
    if letter in list2 :
      removed_letter = list1.remove (letter)
      removed_letter = list2.remove (letter)
+     print ("les lettres communes sont :", removed_letter)
 compteur = len(list1) + len(list2)
 FLAMES = ["F","L","A","M","E","S"]
+print (FLAMES)
 i= int (0)
 while len(FLAMES) >1 :
     i = (i + compteur -1) % len (FLAMES)
     FLAMES.pop(i)
-    print(FLAMES) 
 if FLAMES [0] == "F" :
    print ("you are friends")
 elif FLAMES [0] == "L" :
